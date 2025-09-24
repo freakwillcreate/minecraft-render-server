@@ -1,0 +1,6 @@
+logs/
+world/
+cache/
+*.log
+eula.txt
+server.properties
